@@ -13,8 +13,8 @@ jobs:
     steps:
     
        name: Configure Core RDP Settings
-        shell: powershell
-        run: |
+       shell: powershell
+       run: |
           # Enable Remote Desktop
           Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
 
