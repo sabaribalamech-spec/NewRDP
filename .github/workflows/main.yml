@@ -12,7 +12,7 @@ jobs:
 
     steps:
     
-      - name: Configure Core RDP Settings
+       name: Configure Core RDP Settings
         shell: powershell
         run: |
           # Enable Remote Desktop
