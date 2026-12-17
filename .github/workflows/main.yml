@@ -11,8 +11,7 @@ jobs:
 
 
     steps:
-
-      - 
+    
       - name: Configure Core RDP Settings
         shell: powershell
         run: |
